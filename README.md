@@ -27,15 +27,17 @@ Both Android download buttons use this landing-page repository's latest publishe
 
 [https://github.com/Buttercookiez/HanapMedsesinav2/releases/latest/download/hanap-medisina.apk](https://github.com/Buttercookiez/HanapMedsesinav2/releases/latest/download/hanap-medisina.apk)
 
-The November 22, 2026 caption-fix APK is [`hanap-medisina.apk`](https://github.com/Buttercookiez/HanapMedsesinav2/releases/tag/android-2026-11-22.1), built from app commit [`6cecdd2`](https://github.com/albuerocedrick/hanap-medisina-offline/commit/6cecdd272df7815f1e31944fd4ad418c3563ba7d). The small-plant slide now starts with “Include leaves and stem” instead of repeating “Too close”.
+The November 29, 2026 APK is [`hanap-medisina.apk`](https://github.com/Buttercookiez/HanapMedsesinav2/releases/tag/android-2026-11-29), built from app commit [`171610c`](https://github.com/albuerocedrick/hanap-medisina-offline/commit/171610cfb431dec81c2aa6e6f2e03d058da8d436).
+
+This release installs the supplied MobileNetV3-Large v3 classifier and matching output labels. Scanning covers 16 trained plants plus Unknown, including Bayabas and Guyabano; the Library includes additional reference plants. The model receives raw float32 RGB pixels at 224 × 224 and performs its own rescaling. The supplied label order is preserved so results link to the correct plant entries. Model SHA-256: `50335c3d7b7952ff79795c281c5962deb2d5b7804d7c3a2505f38ab0d6e33ee9`.
 
 The Scan screen opens a compact guide with looping, swipeable animations for framing leaves, small plants, finding even light, and focusing before capture. The new instructional leaf and small-plant images fill their frames and keep the plant visible. The small-plant example shows how to include a short stem and several leaves from the same plant in one clear photo. The camera view no longer displays the reminder box above **Take photo**. The “Don’t show this again” choice is saved on the device. The **Photo tips** button reopens the guide and lets you change that choice. The guide is available in English and Tagalog.
 
 The release also includes alphabetical Library listings, updated plant photos, working comparison search, profile and history improvements, and translucent favorite buttons. It supports Android 7.0+ phones and emulators with armeabi-v7a, arm64-v8a, x86, and x86_64 binaries. Library search matches plant names, local names, and scientific names only.
 
-- Validation: 202 automated tests and TypeScript checks passed. The APK signature matches the previous release. The refreshed guide and camera layout were verified in the Android emulator before this caption-only correction.
-- Size: 136,159,936 bytes (about 136 MB / 129.9 MiB).
-- SHA-256: `36c38fcc00d337655501bac3d9c808fb474f17bee04cb87dcd9391b400da644e`.
+- Validation: 202 automated tests and TypeScript checks passed, including the 17-output model contract and all trained plant links in English and Tagalog. The exact model and labels were verified in the APK. The signing certificate matches the previous release; an in-place Android emulator upgrade and an offline scan completed successfully with no fatal runtime errors. This is a runtime smoke test, not a new accuracy evaluation.
+- Size: 136,159,532 bytes (about 136 MB / 129.9 MiB).
+- SHA-256: `514da3b560e60482b1802edd0efea5ab827fe383f11676fe62bbcef7f092edd0`.
 - Both Android buttons download the same release.
 - The APK is a release asset, so deploying the landing page does not require Git LFS or bundling the installer into the website.
 

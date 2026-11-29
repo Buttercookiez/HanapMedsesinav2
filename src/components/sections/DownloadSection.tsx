@@ -29,9 +29,9 @@ export function DownloadSection() {
             <p className="download-notes">
               Android 7.0+ · Universal APK · 136 MB
               <br />
-              <time dateTime="2026-11-22">Updated November 22, 2026</time>
+              <time dateTime="2026-11-29">Updated November 29, 2026</time>
               <br />
-              Clearer plant examples and a cleaner Scan screen
+              Updated plant model · 16 plants plus Unknown
             </p>
           </div>
         </div>
