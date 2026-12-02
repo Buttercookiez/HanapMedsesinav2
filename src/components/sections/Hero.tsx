@@ -12,7 +12,7 @@ export function Hero() {
             <em>Even offline.</em>
           </h1>
           <p className="hero-description" data-hero-reveal>
-            29 Philippine medicinal plants. English or Tagalog.
+            36 medicinal plant profiles. English or Tagalog.
           </p>
           <div data-hero-reveal>
             <StoreButtons compact />

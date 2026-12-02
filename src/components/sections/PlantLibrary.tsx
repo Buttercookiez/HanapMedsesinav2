@@ -33,9 +33,9 @@ export function PlantLibrary() {
           <h2 data-scroll-text>Get to know the plants.</h2>
         </div>
         <div>
-          <p data-scroll-text>Six of 29 plants. Search or open a profile.</p>
+          <p data-scroll-text>Six of 36 plants. Search or open a profile.</p>
           <a href="#download" className="text-link">
-            All 29 in the app <ArrowUpRight size={17} />
+            All 36 in the app <ArrowUpRight size={17} />
           </a>
         </div>
       </div>

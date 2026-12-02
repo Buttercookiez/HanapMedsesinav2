@@ -27,11 +27,11 @@ export function DownloadSection() {
           <div className="download-actions" data-reveal>
             <StoreButtons />
             <p className="download-notes">
-              Android 7.0+ · Universal APK · 136 MB
+              Android 7.0+ · Universal APK · 137 MB
               <br />
-              <time dateTime="2026-11-29">Updated November 29, 2026</time>
+              <time dateTime="2026-12-02">Updated December 2, 2026</time>
               <br />
-              Updated plant model · 16 plants plus Unknown
+              Six new leaf identification profiles
             </p>
           </div>
         </div>

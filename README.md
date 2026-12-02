@@ -27,17 +27,19 @@ Both Android download buttons use this landing-page repository's latest publishe
 
 [https://github.com/Buttercookiez/HanapMedsesinav2/releases/latest/download/hanap-medisina.apk](https://github.com/Buttercookiez/HanapMedsesinav2/releases/latest/download/hanap-medisina.apk)
 
-The November 29, 2026 APK is [`hanap-medisina.apk`](https://github.com/Buttercookiez/HanapMedsesinav2/releases/tag/android-2026-11-29), built from app commit [`171610c`](https://github.com/albuerocedrick/hanap-medisina-offline/commit/171610cfb431dec81c2aa6e6f2e03d058da8d436).
+The December 2, 2026 APK is [`hanap-medisina.apk`](https://github.com/Buttercookiez/HanapMedsesinav2/releases/tag/android-2026-12-02). It uses app commit [`171610c`](https://github.com/albuerocedrick/hanap-medisina-offline/commit/171610cfb431dec81c2aa6e6f2e03d058da8d436) as its base and includes the six Library profiles added in the local Android checkout.
 
-This release installs the supplied MobileNetV3-Large v3 classifier and matching output labels. Scanning covers 16 trained plants plus Unknown, including Bayabas and Guyabano; the Library includes additional reference plants. The model receives raw float32 RGB pixels at 224 × 224 and performs its own rescaling. The supplied label order is preserved so results link to the correct plant entries. Model SHA-256: `50335c3d7b7952ff79795c281c5962deb2d5b7804d7c3a2505f38ab0d6e33ee9`.
+The Library has 36 profiles. Select **Leaf identification** to find Akapulko, Alagaw, Ampalaya, Makahiya, Sulasi, and Takip-kuhol. The new profiles include leaf features, offline photos with credits, and study links in English and Tagalog.
+
+The bundled MobileNetV3-Large v3 model recognizes 16 trained plants, including Bayabas and Guyabano, plus Unknown. It receives raw float32 RGB pixels at 224 × 224 and performs its own rescaling. The bundled label order links scan results to their plant profiles. Model SHA-256 `50335c3d7b7952ff79795c281c5962deb2d5b7804d7c3a2505f38ab0d6e33ee9`.
 
 The Scan screen opens a compact guide with looping, swipeable animations for framing leaves, small plants, finding even light, and focusing before capture. The new instructional leaf and small-plant images fill their frames and keep the plant visible. The small-plant example shows how to include a short stem and several leaves from the same plant in one clear photo. The camera view no longer displays the reminder box above **Take photo**. The “Don’t show this again” choice is saved on the device. The **Photo tips** button reopens the guide and lets you change that choice. The guide is available in English and Tagalog.
 
 The release also includes alphabetical Library listings, updated plant photos, working comparison search, profile and history improvements, and translucent favorite buttons. It supports Android 7.0+ phones and emulators with armeabi-v7a, arm64-v8a, x86, and x86_64 binaries. Library search matches plant names, local names, and scientific names only.
 
-- Validation: 202 automated tests and TypeScript checks passed, including the 17-output model contract and all trained plant links in English and Tagalog. The exact model and labels were verified in the APK. The signing certificate matches the previous release; an in-place Android emulator upgrade and an offline scan completed successfully with no fatal runtime errors. This is a runtime smoke test, not a new accuracy evaluation.
-- Size: 136,159,532 bytes (about 136 MB / 129.9 MiB).
-- SHA-256: `514da3b560e60482b1802edd0efea5ab827fe383f11676fe62bbcef7f092edd0`.
+- All 203 automated tests and TypeScript checks passed. APK inspection verified the six new bilingual profiles, their exact photo assets, and the bundled model. The signing certificate matches the November 29 APK.
+- File size is 137,158,084 bytes (about 137 MB / 130.8 MiB).
+- APK SHA-256 `193158e1aca936988edeb618152f6c67763e62f32756bc0bbef095552ec4d0ec`.
 - Both Android buttons download the same release.
 - The APK is a release asset, so deploying the landing page does not require Git LFS or bundling the installer into the website.
 
@@ -47,7 +49,7 @@ To release an updated app, publish a new release in `Buttercookiez/HanapMedsesin
 
 ## Content and assets
 
-Feature descriptions and the 29-profile count come from the local offline app's README, library service, settings store, and English plant dataset. Featured names, species, families, origins, and habitats are extracted into `src/data/plants.json`. Update that file when the app's catalog changes.
+Feature descriptions and the 36-profile count come from the local offline app's README, library service, settings store, and English plant dataset. Featured names, species, families, origins, and habitats are extracted into `src/data/plants.json`.
 
 The screenshots in `public/app/` are compressed WebP copies of the app's home, library, plant detail, and history screens. The phone preview uses these images as textures: drag horizontally to turn it, tap its display to browse, or use the screen tabs. It demonstrates the app's screens; camera identification runs in the Android app. The original app files remain unchanged.
 
